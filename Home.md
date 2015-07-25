@@ -44,3 +44,31 @@ Criar o arquivo /WEB-INF/spring-context.xml:
 		
 	</beans>
 
+## Mensagens internacionalizadas
+1. Deve ser criado um arquivo .properties (mensagens.properties) em WEB-INF.
+2. No arquivo de configuração do spring (spring-context) deve ser adicionada a seguinte configuração:
+
+	<bean id="messageSource" 
+		class="org.springframework.context.support.ReloadableResourceBundleMessageSource">
+		<property name="basename" value="/WEB-INF/mensagens" /> 
+	</bean>
+
+## Validações
+Para que seja possível usar as anotações para validações, é necessário indicar as seguintes dependências no pom.xml:
+
+		<dependency>
+			<groupId>javax.validation</groupId>
+			<artifactId>validation-api</artifactId>
+			<version>1.1.0.Final</version>
+		</dependency>
+
+		<dependency>
+			<groupId>org.hibernate</groupId>
+			<artifactId>hibernate-validator</artifactId>
+			<version>4.3.2.Final</version>
+		</dependency>
+
+## Mensagens de validação customizadas
+Deve ser criado o arquivo ValidationMessages.properties em src e indicar as chaves definidas nesse arquivo nas anotações de validação presentes nos java beans.
+
+
