@@ -45,8 +45,8 @@ Criar o arquivo /WEB-INF/spring-context.xml:
 	</beans>
 
 ## Mensagens internacionalizadas
-1. Deve ser criado um arquivo .properties (mensagens.properties) em WEB-INF.
-2. No arquivo de configuração do spring (spring-context) deve ser adicionada a seguinte configuração:
+Deve ser criado um arquivo .properties (mensagens.properties) em WEB-INF.
+No arquivo de configuração do spring (spring-context) deve ser adicionada a seguinte configuração:
 
 	<bean id="messageSource" 
 		class="org.springframework.context.support.ReloadableResourceBundleMessageSource">
