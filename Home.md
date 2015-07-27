@@ -71,3 +71,11 @@ Para que seja possível usar as anotações para validações, é necessário in
 ## Mensagens de validação customizadas
 Deve ser criado o arquivo ValidationMessages.properties em src e indicar as chaves definidas nesse arquivo nas anotações de validação presentes nos java beans.
 
+## Usar @DateTimeFormat
+Adicionar a seguinte dependência:
+
+    <dependency>
+        <groupId>joda-time</groupId>
+	<artifactId>joda-time</artifactId>
+	<version>2.3</version>
+    </dependency>
