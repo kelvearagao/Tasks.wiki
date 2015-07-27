@@ -76,6 +76,6 @@ Adicionar a seguinte dependência:
 
     <dependency>
         <groupId>joda-time</groupId>
-	<artifactId>joda-time</artifactId>
-	<version>2.3</version>
+        <artifactId>joda-time</artifactId>
+        <version>2.3</version>
     </dependency>
